@@ -1,0 +1,142 @@
+* {
+    background-color:#010208;
+    color:white;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.container {
+    width:1320px;
+    margin:0 auto;
+}
+.nav-bar__items {
+    display:flex;
+    justify-content: space-between;
+    position:fixed;
+    width:1320px;
+    top:0;
+    
+}
+
+.div-text__item {
+    display: flex;
+    align-items: center;
+    gap:10px;
+}
+.div-text__item a{
+    font-size: 16px;
+    font-weight:400;
+    text-decoration: none;
+    text-transform: uppercase;
+    line-height: 24px;
+}
+
+.text-weight__item , .text-weight__item1{
+  font-size:32px;
+  font-weight:600;
+  font-weight: bold;
+} 
+.text-weight__item p {
+    text-align: center;
+}
+
+span {
+    font-weight:300;
+}
+
+.main-section__items {
+    display:flex;
+    justify-content:space-evenly;
+    flex-direction:column;
+    align-items: center;
+    height:729.6px;
+}
+
+
+
+.font-first__icon {
+    font-weight:900;
+    font-style:normal;
+    font-size:40px;
+}
+
+.company-icons__item {
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 96px;
+    margin-bottom: 96px;
+}
+/*Works items*/
+
+.work__items {
+    display:flex;
+    justify-content:space-evenly;
+    margin-top: 96px;
+}
+
+.templete__items {
+    font-size: 16px;
+    text-transform: uppercase;
+}
+
+.design__item {
+    font-size:18px;
+    font-weight:300;
+    margin-top:10px;
+}
+
+button {
+    background: #0000;
+    border: 1px solid #e3e4e68c;
+    border-radius: 100px;
+    color: #e3e4e6;
+    font-family: Work Sans;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    gap: 8px;
+    letter-spacing: .04em;
+    padding: 8px 16px;
+    text-transform: uppercase;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color:#BF41BE;
+    color:white;
+}
+
+.text-weight__item1 {
+    margin:auto 0;
+}
+
+.about__items {
+    display: flex;
+    justify-content: space-evenly;
+    margin-top:100px;
+}
+
+.there-image__items {
+    display: flex;
+    flex-direction:row;
+    gap:20px;
+}
+
+.this-picture {
+    align-content: center;
+}
+
+
+.line__item {
+    text-align: center;
+    margin-top:100px;
+}
+
+
+
+.icons a {
+    justify-content: space-evenly;
+    color:#7D7E82;
+    margin-right:50px;
+    margin:20px 0;
+}
